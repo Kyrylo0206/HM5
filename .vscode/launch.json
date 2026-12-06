@@ -1,0 +1,24 @@
+{
+    "configurations": [
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:HM5}",
+            "name": "Debug ShopDemo",
+            "target": "ShopDemo",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug ShopDemo"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:HM5}",
+            "name": "Release ShopDemo",
+            "target": "ShopDemo",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release ShopDemo"
+        }
+    ]
+}
